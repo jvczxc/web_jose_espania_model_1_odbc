@@ -1,0 +1,518 @@
+﻿
+/**
+ * LIBRARY
+ */
+.item {
+    font-size: 13px;
+    margin: 0;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-bottom: 1px solid transparent;
+    border: 1px solid #433827;
+    background-color: #1b1d1e;
+    color: #c4b998;
+    position: relative;
+}
+
+@media screen and (min-width: 768px) {
+    .item {
+        font-size: 14px;
+    }
+}
+
+.item .row > div {
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+}
+
+.item span {
+    vertical-align: middle;
+}
+
+.item span {
+    white-space: nowrap;
+}
+
+.item-sort-0 .item-name {
+    color: white;
+}
+
+.item-sort-1 .item-name {
+    /*color: #0f6674;*/
+    /*color: deepskyblue;*/
+    color: #05B2D2;
+}
+
+.item-sort-2 .item-name {
+    color: dodgerblue;
+}
+
+.item-sort-3 .item-name {
+    color: limegreen;
+}
+
+.item-sort-4 .item-name {
+    color: yellow;
+}
+
+.item-sort-5 .item-name {
+    color: goldenrod;
+}
+
+.item-sort-6 .item-name {
+    color: #de93a0;
+}
+
+.item-sort-7 .item-name {
+    color: hotpink;
+}
+
+.item-sort-8 .item-name {
+    color: blueviolet;
+}
+
+.desc-color-0 {
+    color: gray;
+}
+
+.desc-color-1 {
+    color: #47cee6;
+}
+
+.desc-color-2 {
+    color: #6df36d;
+}
+
+.desc-color-3 {
+    color: yellow;
+}
+
+.desc-color-4 {
+    color: #ff7777;
+}
+
+.desc-color-5 {
+    color: gray;
+}
+
+.item .item-icon {
+    border: 1px solid white;
+    padding: 3px;
+    /*margin: 0 10px 0 0;*/
+    margin: 0 auto;
+}
+
+.item .faction-icon {
+    display: inline-block;
+    margin: 0 5px;
+    vertical-align: middle;
+}
+
+.item .job-icon {
+    display: inline-block;
+    margin: 0 5px;
+    vertical-align: middle;
+}
+
+.item .slot-box, .item-tooltip .slot-box {
+    height: 17px;
+    width: 17px;
+    display: inline-block;
+    background-color: #1b1d1e;
+    border: 0.5px solid #6f5d42;
+    padding: 0;
+    margin: 0 2px;
+    vertical-align: middle;
+}
+
+.item-tooltip .slot-box {
+    background-color: #0a0a0a;
+    border: 0.5px solid #423522;
+}
+
+.item-sort-1 .item-icon {
+    border-color: #05B2D2 !important;
+}
+
+.item-sort-2 .item-icon {
+    border-color: dodgerblue !important;
+}
+
+.item-sort-3 .item-icon {
+    border-color: limegreen !important;
+}
+
+.item-sort-4 .item-icon {
+    border-color: yellow !important;
+}
+
+.item-sort-5 .item-icon {
+    border-color: goldenrod !important;
+}
+
+.item-sort-6 .item-icon {
+    border-color: pink !important;
+}
+
+.item-sort-7 .item-icon {
+    border-color: hotpink !important;
+}
+
+.item-sort-8 .item-icon {
+    border-color: blueviolet !important;
+}
+
+span.item-stats-value {
+    color: #fbff00;
+    /* font-weight: bold; */
+}
+
+span.item-stats-orange {
+    color: #f7a000;
+}
+
+p.item-stats {
+    margin: 0;
+}
+
+.item-stats-hp {
+    color: palevioletred;
+}
+
+.item-stats-sp {
+    color: gold;
+}
+
+.item-stats-mp {
+    color: dodgerblue;
+}
+
+.item-stats-str {
+    color: indianred;
+}
+
+.item-stats-dex {
+    color: yellow;
+}
+
+.item-stats-rec {
+    color: blueviolet;
+}
+
+.item-stats-int {
+    color: royalblue;
+}
+
+.item-stats-wis {
+    color: seagreen;
+}
+
+.item-stats-luc {
+    color: deepskyblue;
+}
+
+.item-stats-movement-speed {
+    color: #f7f718;
+}
+
+.item-stats-attack-speed {
+    color: #f7f718;
+}
+
+.item-speed {
+    /*color: aquamarine;*/
+}
+
+.item-speed-0 {
+    color: darkred;
+}
+
+.item-speed-1 {
+    color: darkred;
+}
+
+.item-speed-2 {
+    color: orangered;
+}
+
+.item-speed-3 {
+    color: orange;
+}
+
+.item-speed-4 {
+    color: yellow;
+}
+
+.item-speed-5 {
+    color: deepskyblue;
+}
+
+.item-speed-6 {
+    color: yellowgreen;
+}
+
+.item-speed-7 {
+    color: lightgreen;
+}
+
+.item-speed-8 {
+    color: limegreen;
+}
+
+.lapis-group {
+    color: darkgray;
+}
+
+.lapis-reqlv {
+    color: orange;
+}
+
+.lapis-destroy {
+    color: indianred;
+}
+
+.lapis-rate {
+    color: deepskyblue;
+}
+
+.item button.no-style {
+    background: none;
+    border: none;
+    width: 100%;
+    outline: none;
+    color: inherit;
+}
+
+.item-tooltip {
+    padding: 0 10px 10px;
+    letter-spacing: 0.5px;
+}
+
+    .item-tooltip .item-name {
+        font-size: 13px;
+    }
+    .item-tooltip .desc {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+    .item-tooltip .stats {
+        font-size: 13px;
+    }
+    .item-tooltip .gems {
+        margin-top: 5px;
+    }
+
+.gem-icon {
+    width: 100%;
+    height: 100%;
+    padding: 1px;
+    display: block;
+}
+
+
+.gem-icon {
+    width: 100%;
+    height: 100%;
+    padding: 1px;
+    display: block;
+}
+
+/* Icons */
+td div.i0 {
+    background: url(../images/ranks.png) no-repeat 0 0;
+    width: 28px;
+    height: 16px;
+}
+
+td div.i1 {
+    background: url(../images/ranks.png) no-repeat 0 -26px;
+    width: 28px;
+    height: 16px;
+}
+
+td div.i2 {
+    background: url(../images/ranks.png) no-repeat 0 -52px;
+    width: 28px;
+    height: 16px;
+}
+
+td div.i3 {
+    background: url(../images/ranks.png) no-repeat 0 -78px;
+    width: 29px;
+    height: 17px;
+}
+
+td div.i4 {
+    background: url(../images/ranks.png) no-repeat 0 -104px;
+    width: 29px;
+    height: 15px;
+}
+
+td div.i5 {
+    background: url(../images/ranks.png) no-repeat 0 -129px;
+    width: 28px;
+    height: 18px;
+}
+
+td div.i6 {
+    background: url(../images/ranks.png) no-repeat 0 -157px;
+    width: 30px;
+    height: 17px;
+}
+
+td div.i7 {
+    background: url(../images/ranks.png) no-repeat 0 -184px;
+    width: 29px;
+    height: 17px;
+}
+
+td div.i8 {
+    background: url(../images/ranks.png) no-repeat 0 -211px;
+    width: 28px;
+    height: 16px;
+}
+
+td div.i9 {
+    background: url(../images/ranks.png) no-repeat 0 -237px;
+    width: 28px;
+    height: 18px;
+}
+
+td div.i10 {
+    background: url(../images/ranks.png) no-repeat 0 -265px;
+    width: 29px;
+    height: 18px;
+}
+
+td div.i11 {
+    background: url(../images/ranks.png) no-repeat 0 -293px;
+    width: 29px;
+    height: 24px;
+}
+
+td div.i12 {
+    background: url(../images/ranks.png) no-repeat 0 -327px;
+    width: 29px;
+    height: 18px;
+}
+
+td div.i13 {
+    background: url(../images/ranks.png) no-repeat 0 -355px;
+    width: 29px;
+    height: 18px;
+}
+
+td div.i14 {
+    background: url(../images/ranks.png) no-repeat 0 -383px;
+    width: 29px;
+    height: 18px;
+}
+
+td div.i15 {
+    background: url(../images/ranks.png) no-repeat 0 -411px;
+    width: 29px;
+    height: 18px;
+}
+
+td div.i16 {
+    background: url(../images/ranks.png) no-repeat 0 -439px;
+    width: 29px;
+    height: 18px;
+}
+
+
+.job-radios .job-radio {
+    padding: 0 5px;
+}
+
+.job-radios input[type=radio] {
+    display: none
+}
+
+    .job-radios input[type=radio]:checked + .job-radio .job-icon {
+        border: 2px solid #b3870c;
+    }
+
+.job-radio .job-icon {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+    background-size: contain;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 50%;
+}
+
+.job-icon {
+    position: relative;
+    margin: 0 auto;
+}
+
+.job-all {
+    background: url(../images/job-all.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-0 {
+    background: url(../images/job-0.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-1 {
+    background: url(../images/job-1.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-2 {
+    background: url(../images/job-2.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-3 {
+    background: url(../images/job-3.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-4 {
+    background: url(../images/job-4.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.job-5 {
+    background: url(../images/job-5.png) no-repeat;
+    width: 21px;
+    height: 21px;
+}
+
+.rank-icon {
+    margin: 0 auto;
+}
+
+    .rank-icon.inline {
+        display: inline;
+        position: absolute;
+        margin: 0 5px;
+        top: 50%;
+        transform: translateY(-45%);
+    }
+
+.faction-icon {
+    width: 21px;
+    height: 20px;
+    margin: 0 auto;
+}
+
+.faction-0 {
+    background: url(../images/factions.png) no-repeat center bottom;
+}
+
+.faction-1 {
+    background: url(../images/factions.png) no-repeat center top;
+}

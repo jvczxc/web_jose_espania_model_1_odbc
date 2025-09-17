@@ -1,0 +1,8 @@
+[15-May-2024 20:36:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_connect() in /home/createso/templates.createsoftw.com/wwwroot2/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/createso/templates.createsoftw.com/wwwroot2/index.php on line 8
+[28-Jul-2025 15:12:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function odbc_connect() in /home/createso/templates.createsoftw.com/wwwroot2/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/createso/templates.createsoftw.com/wwwroot2/index.php on line 8

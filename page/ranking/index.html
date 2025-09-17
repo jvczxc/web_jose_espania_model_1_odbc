@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html>
+
+<!-- Mirrored from shaiyaeternalday.ddns.net/ranking/index.php by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 31 Jul 2017 15:38:18 GMT -->
+<head>
+	<title>Shaiya PVP Ranking</title>
+	<meta name="description" content="Shaiya PVP Ranking" />
+	<meta name="keywords" content="shaiya mmo free rpg ranking Abrasive" />
+	<meta name="robots" content="index,follow" />
+	<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Style-Type" content="text/css" />
+	<link rel="stylesheet" href="css/rank.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="css/jquery.qtip.css" type="text/css" media="all" />
+	<script type="text/javascript" src="../../ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
+	<script type="text/javascript" src="js/jquery.qtip.min.js"></script>
+	<script type="text/javascript" src="js/lib.js"></script>
+</head>
+<body>
+	<noscript>
+		<div id="noscriptPadding">&nbsp;</div>
+		<div id="noScriptWarning">Este site não funcionará corretamente com o javascript desabilitado.</div>
+	</noscript>
+	<div id="content">
+		<center><h2 class="title">PVP Rankings</h2></center>
+		<form id="rankingsForm" name="rankingsForm" method="post" action="../ranking/rank.controller.php">
+			<fieldset class="border">
+				<legend>Nivel do Jogador</legend>
+				<select name="level" class="rankingsFormFilter" style="width:100px;">
+					<option value="">Todos</option>
+					<option value="1">1 - 15</option>
+					<option value="2">20 - 30</option>
+					<option value="3">31 - 70</option>
+				</select>
+			</fieldset>
+			<fieldset class="border">
+				<legend>Classe</legend>
+				<select name="class" class="rankingsFormFilter" style="width:100px;">
+					<option value="">Todos</option>
+					<option value="fighter">Lutador</option>
+					<option value="defender">Defensor</option>
+					<option value="archer">Arqueiro</option>
+					<option value="ranger">Ranger</option>
+					<option value="mage">Mageo</option>
+					<option value="priest">Clerigo</option>
+					<option value="warrior">Guerreiro</option>
+					<option value="guardian">Guardião</option>
+					<option value="hunter">Caçador</option>
+					<option value="assassin">Assassino</option>
+					<option value="pagan">Pagão</option>
+					<option value="oracle">Oraculo</option>
+				</select>
+			</fieldset>
+			<fieldset class="border">
+				<legend>Facção</legend>
+				<select name="faction" class="rankingsFormFilter" style="width:100px;">
+					<option value="">Todos</option>
+					<option value="1">Alianza de la Luz</option>
+					<option value="2">Union de Furia</option>
+				</select>
+			</fieldset>
+			<fieldset class="border">
+				<legend>Avançar</legend>
+				<input type="button" id="rankingsFormSubmit" value="Go!" style="width:50px;" />
+			</fieldset>
+		</form>
+		<div id="rankingsFormResult"></div>
+	</div>
+	<div id="footer">
+		<center><i>Desenvolvedor : Abrasive / @2016 Warth Games.</i></center>
+	</div>
+	<script type="text/javascript">
+		//<![CDATA[
+		jQuery(document).ready(function(){
+			var rankingsForm = new AjaxResultTable('rankingsForm',0,25,{'K1':'DESC'});
+		});
+		//]]>
+	</script>
+</body>
+
+<!-- Mirrored from shaiyaeternalday.ddns.net/ranking/index.php by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 31 Jul 2017 15:38:24 GMT -->
+</html>

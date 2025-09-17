@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<system.webServer>
+		<directoryBrowse enabled="false" />
+		<handlers>
+			<remove name="PHP_via_FastCGI" />
+			<remove name="php-5.3.9" />
+			<add name="FastCGI" path="*.php" verb="*" modules="FastCgiModule" scriptProcessor="C:\Program Files (x86)\PHP\v7.0\php-cgi.exe" resourceType="File" />
+		</handlers>
+	</system.webServer>
+</configuration>
